@@ -1,0 +1,7 @@
+# signage.mridda.com shows the Signage page.
+# Needs signage.mridda.com added as a domain alias in Netlify.
+[[redirects]]
+  from = "https://signage.mridda.com/"
+  to = "/signage.html"
+  status = 200
+  force = true
